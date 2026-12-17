@@ -1,0 +1,496 @@
+<!-- ==========================================
+     بداية ملف HTML - صفحة أكاديمية كود المستقبل التقنية
+     ========================================== -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- ترميز الأحرف العربية وضبط التجاوب مع الشاشات -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أكاديمية كود المستقبل التقنية | تدريب برمجي وتقني احترافي</title>
+
+  <!-- استدعاء خطوط Google Fonts العربية: Cairo للعناوين و IBM Plex Sans Arabic للنصوص -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ربط ملف التنسيقات الرئيسي -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==========================================
+       بداية الهيدر وشريط التنقل العلوي
+       ========================================== -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <!-- شعار الأكاديمية مع إبراز كلمة المستقبل بالبرتقالي -->
+      <a href="#home" class="logo">كود <span>المستقبل</span></a>
+
+      <!-- روابط التنقل بين أقسام الصفحة -->
+      <nav class="nav-links">
+        <a href="#about">عن الأكاديمية</a>
+        <a href="#tracks">المسارات</a>
+        <a href="#pricing">الباقات</a>
+        <a href="#testimonials">آراء المتدربين</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <!-- زر سريع للانتقال إلى نموذج الحجز -->
+      <a href="#register" class="btn btn-orange btn-sm">احجز مقعدك الآن</a>
+    </div>
+  </header>
+  <!-- نهاية الهيدر وشريط التنقل العلوي -->
+
+  <!-- ==========================================
+       بداية القسم الأول (كحلي): Hero ونموذج الحجز والإحصائيات
+       ========================================== -->
+  <section id="home" class="section-navy hero-section has-shapes">
+    <!-- أشكال هندسية متحركة في الخلفية لإضفاء حيوية -->
+    <div class="ambient-shapes" aria-hidden="true">
+      <span class="shape shape-1"></span>
+      <span class="shape shape-2"></span>
+      <span class="shape shape-3"></span>
+    </div>
+
+    <div class="container hero-grid">
+      <!-- العمود الأيمن: الشعار التعريفي والعداد التنازلي والأزرار -->
+      <div class="hero-content reveal-item">
+        <span class="badge-orange live-badge">دبلومات ودورات  تدريبية مكثفة — مدة كل دبلوم 3 شهور</span>
+        <h1>اصنع مستقبلك التقني مع <span>أكاديمية كود المستقبل</span></h1>
+        <p>تدريب عملي تطبيقي 100% عن بُعد (أونلاين) يؤهلك لسوق العمل العالمي في البرمجة، الذكاء الاصطناعي، والتصميم الجرافيكي بمشاريع حقيقية.</p>
+
+        <!-- عداد تنازلي حي لنهاية التسجيل -->
+        <div class="countdown-box reflective-card">
+          <p class="countdown-title">ينتهي التسجيل للدفعة القادمة خلال:</p>
+          <div class="countdown-timer">
+            <div class="time-unit"><span id="days">14</span><small>يوم</small></div>
+            <div class="time-unit"><span id="hours">08</span><small>ساعة</small></div>
+            <div class="time-unit"><span id="minutes">45</span><small>دقيقة</small></div>
+            <div class="time-unit"><span id="seconds">30</span><small>ثانية</small></div>
+          </div>
+        </div>
+
+        <!-- أزرار الانتقال السريع -->
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-orange">استكشف الباقات والأسعار</a>
+          <a href="#tracks" class="btn btn-outline-white">تصفح المسارات</a>
+        </div>
+      </div>
+
+      <!-- العمود الأيسر: بطاقة نموذج الحجز السريع -->
+      <div id="register" class="register-card reflective-card reveal-item">
+        <h3>احجز مقعدك الآن</h3>
+        <p class="form-sub">سجّل بياناتك وسنتواصل معك عبر الواتساب لتأكيد المقعد</p>
+        <form id="bookingForm">
+          <div class="form-group">
+            <label for="fullName">الاسم الكامل</label>
+            <input type="text" id="fullName" placeholder="مثال: هاجر بادي" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">رقم الجوال / الواتساب (مع مفتاح الدولة)</label>
+            <input type="tel" id="phone" placeholder="مثال: 2499XXXXXXXX أو 9665XXXXXXXX" required />
+          </div>
+          <div class="form-group">
+            <label for="courseSelect">المسار التدريبي المطلوب</label>
+            <select id="courseSelect" required>
+              <option value="">-- اختر المسار --</option>
+              <option value="الذكاء الاصطناعي وتطبيقاته">الذكاء الاصطناعي وتطبيقاته (3 شهور)</option>
+              <option value="تطوير الواجهات الأمامية (Front-End)">تطوير الواجهات الأمامية Front-End (3 شهور)</option>
+              <option value="التصميم الجرافيكي والهوية البصرية">التصميم الجرافيكي والهوية البصرية (3 شهور)</option>
+              <option value="الباقة الشاملة (Front-End + Back-End)">الباقة الشاملة Front-End + Back-End (3 شهور)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="certType">نوع الشهادة</label>
+            <select id="certType" required>
+              <option value="بشهادة معتمدة">بشهادة معتمدة</option>
+              <option value="بدون شهادة اعتماد">بدون شهادة اعتماد</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-orange btn-full">تأكيد الحجز عبر الواتساب</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- شريط الإحصائيات (بطاقات بيج بإطار عاكس على خلفية كحلية) -->
+    <div class="container stats-grid">
+      <div class="stat-card reflective-card reveal-item">
+        <span class="stat-num">+12</span>
+        <p>مشروع عملي لكل متدرب</p>
+      </div>
+      <div class="stat-card reflective-card reveal-item">
+        <span class="stat-num">3</span>
+        <p>شهور تدريب مكثف</p>
+      </div>
+      <div class="stat-card reflective-card reveal-item">
+        <span class="stat-num">100%</span>
+        <p>شهادات معتمدة وتطبيق عملي</p>
+      </div>
+      <div class="stat-card reflective-card reveal-item">
+        <span class="stat-num">24/7</span>
+        <p>دعم مباشر ومتابعة</p>
+      </div>
+    </div>
+  </section>
+  <!-- نهاية القسم الأول (كحلي) -->
+
+  <!-- ==========================================
+       بداية القسم الثاني (بيج): عن الأكاديمية
+       ========================================== -->
+  <section id="about" class="section-beige">
+    <div class="container about-grid">
+      <!-- النص التعريفي والرؤية والرسالة -->
+      <div class="about-text reveal-item">
+        <span class="section-tag">من نحن</span>
+        <h2>عن أكاديمية كود المستقبل التقنية</h2>
+        <p>أكاديمية تقنية رائدة تأسست برؤية سودانية طموحة لتأهيل الكوادر السودانية والعربية لسوق العمل التقني العالمي، نقدم دبلومات ودورات تدريبية مكثفة وعملية عن بُعد (أونلاين) في البرمجة، الذكاء الاصطناعي، والتصميم الجرافيكي وفق أحدث المعايير العالمية وبإشراف مدربين محترفين.</p>
+        <p><strong>رؤيتنا:</strong> أن نكون الخيار الأول للتدريب التقني التطبيقي وبناء مسارات مهنية ناجحة للطلاب في السودان والعالم العربي.</p>
+        <p><strong>رسالتنا:</strong> تمكين المتدربين من المهارات العملية التي تؤهلهم للعمل الحر أو الالتحاق بأفضل الشركات التقنية.</p>
+      </div>
+
+      <!-- البطاقة الكحلية التعريفية على خلفية بيج -->
+      <div class="about-card-box reveal-item">
+        <div class="academy-badge-card reflective-card">
+          <div class="icon-circle floating-icon">🎓</div>
+          <h3>الخرطوم — تدريب أونلاين عن بُعد</h3>
+          <p>متاح للطلاب في السودان، السعودية، وجميع دول العالم ببث مباشر وتطبيق عملي مستمر.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- نهاية القسم الثاني (بيج) -->
+
+  <!-- ==========================================
+       بداية القسم الثالث (كحلي): المسارات التدريبية
+       ========================================== -->
+  <section id="tracks" class="section-navy has-shapes">
+    <div class="ambient-shapes" aria-hidden="true">
+      <span class="shape shape-2"></span>
+      <span class="shape shape-4"></span>
+    </div>
+
+    <div class="container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">تخصصاتنا</span>
+        <h2>مساراتنا التدريبية الاحترافية</h2>
+        <p>اختر المسار المناسب لطموحك — مدة كل دورة 3 شهور كاملة</p>
+      </div>
+
+      <!-- بطاقات بيج بإطار عاكس على خلفية كحلية -->
+      <div class="grid-4">
+        <div class="card-beige reflective-card reveal-item">
+          <div>
+            <div class="card-icon floating-icon">🤖</div>
+            <h3>الذكاء الاصطناعي وتطبيقاته</h3>
+            <p>إتقان هندسة الأوامر، أدوات الذكاء الاصطناعي التوليدي، وأتمتة المهام الذكية للأعمال.</p>
+          </div>
+          <span class="duration-pill">المدة: 3 شهور</span>
+        </div>
+
+        <div class="card-beige reflective-card reveal-item">
+          <div>
+            <div class="card-icon floating-icon">💻</div>
+            <h3>تطوير الواجهات (Front-End)</h3>
+            <p>بناء مواقع متجاوبة واحترافية باستخدام HTML5, CSS3, JavaScript وتقنيات الويب الحديثة.</p>
+          </div>
+          <span class="duration-pill">المدة: 3 شهور</span>
+        </div>
+
+        <div class="card-beige reflective-card reveal-item">
+          <div>
+            <div class="card-icon floating-icon">🎨</div>
+            <h3>التصميم الجرافيكي</h3>
+            <p>تصميم الشعارات والهويات البصرية والإعلانات الاحترافية وبناء ملف أعمال متكامل.</p>
+          </div>
+          <span class="duration-pill">المدة: 3 شهور</span>
+        </div>
+
+        <div class="card-beige reflective-card reveal-item">
+          <div>
+            <div class="card-icon floating-icon">🚀</div>
+            <h3>المسار الشامل (Full-Stack)</h3>
+            <p>احتراف تطوير الواجهات الأمامية والخلفية (Front-End + Back-End) لبناء تطبيقات متكاملة.</p>
+          </div>
+          <span class="duration-pill">المدة: 3 شهور</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- نهاية القسم الثالث (كحلي) -->
+
+  <!-- ==========================================
+       بداية القسم الرابع (بيج): الباقات والأسعار
+       ========================================== -->
+  <section id="pricing" class="section-beige">
+    <div class="container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">رسوم ميسّرة وخيارات متعددة</span>
+        <h2>الباقات التدريبية والأسعار</h2>
+        <p>مدة كل دورة 3 شهور — اختر العملة المناسبة لعرض الرسوم</p>
+      </div>
+
+      <!-- أزرار تبديل العملات الثلاث -->
+      <div class="currency-switcher reveal-item">
+        <button class="curr-btn active" type="button" data-currency="sar">السعودية والخليج (ريال)</button>
+        <button class="curr-btn" type="button" data-currency="sdg">باقة دعم السودانيين (جنيه)</button>
+        <button class="curr-btn" type="button" data-currency="usd">دعم السودانيين بالخارج (دولار)</button>
+      </div>
+      <p id="currencyNote" class="currency-note">الأسعار بالريال السعودي (SAR)</p>
+
+      <!-- بطاقات كحلية بإطار عاكس على خلفية بيج -->
+      <div class="grid-4">
+        <!-- باقة الذكاء الاصطناعي -->
+        <div class="price-card reflective-card reveal-item">
+          <div>
+            <h3>الذكاء الاصطناعي</h3>
+            <p class="course-period">مدة الدورة: 3 شهور</p>
+            <div class="price-box">
+              <div class="price-main"><span class="val" data-sar="500 ريال" data-sdg="650,000 جنيه" data-usd="$70">500 ريال</span> <small>بشهادة معتمدة</small></div>
+              <div class="price-alt"><span class="val" data-sar="350 ريال" data-sdg="450,000 جنيه" data-usd="$50">350 ريال</span> <small>بدون شهادة</small></div>
+            </div>
+            <ul class="features-list">
+              <li>✓ تطبيق عملي على أدوات AI</li>
+              <li>✓ مشاريع حقيقية لملف أعمالك</li>
+              <li>✓ متابعة مستمرة مع المدرب</li>
+            </ul>
+          </div>
+          <button class="btn btn-orange btn-full select-course-btn" type="button" data-course="الذكاء الاصطناعي وتطبيقاته">سجّل في هذه الدورة</button>
+        </div>
+
+        <!-- باقة Front-End -->
+        <div class="price-card reflective-card reveal-item">
+          <div>
+            <h3>تطوير الواجهات (Front-End)</h3>
+            <p class="course-period">مدة الدورة: 3 شهور</p>
+            <div class="price-box">
+              <div class="price-main"><span class="val" data-sar="800 ريال" data-sdg="950,000 جنيه" data-usd="$110">800 ريال</span> <small>بشهادة معتمدة</small></div>
+              <div class="price-alt"><span class="val" data-sar="600 ريال" data-sdg="700,000 جنيه" data-usd="$80">600 ريال</span> <small>بدون شهادة</small></div>
+            </div>
+            <ul class="features-list">
+              <li>✓ أساسيات HTML5 و CSS3 و JavaScript</li>
+              <li>✓ تصميم مواقع متجاوبة مع الجوال</li>
+              <li>✓ مشاريع عملية لبناء معرض أعمالك</li>
+            </ul>
+          </div>
+          <button class="btn btn-orange btn-full select-course-btn" type="button" data-course="تطوير الواجهات الأمامية (Front-End)">سجّل في هذه الدورة</button>
+        </div>
+
+        <!-- باقة التصميم الجرافيكي -->
+        <div class="price-card reflective-card reveal-item">
+          <div>
+            <h3>التصميم الجرافيكي</h3>
+            <p class="course-period">مدة الدورة: 3 شهور</p>
+            <div class="price-box">
+              <div class="price-main"><span class="val" data-sar="650 ريال" data-sdg="800,000 جنيه" data-usd="$90">650 ريال</span> <small>بشهادة معتمدة</small></div>
+              <div class="price-alt"><span class="val" data-sar="450 ريال" data-sdg="550,000 جنيه" data-usd="$65">450 ريال</span> <small>بدون شهادة</small></div>
+            </div>
+            <ul class="features-list">
+              <li>✓ تصميم الشعارات والهوية البصرية</li>
+              <li>✓ تصاميم السوشيال ميديا والإعلانات</li>
+              <li>✓ بناء بورتفوليو احترافي متكامل</li>
+            </ul>
+          </div>
+          <button class="btn btn-orange btn-full select-course-btn" type="button" data-course="التصميم الجرافيكي والهوية البصرية">سجّل في هذه الدورة</button>
+        </div>
+
+        <!-- الباقة الشاملة (Full-Stack) -->
+        <div class="price-card featured-price reflective-card reveal-item">
+          <div>
+            <span class="popular-tag">الأكثر طلباً</span>
+            <h3>الباقة الشاملة (Full-Stack)</h3>
+            <p class="course-period">مدة الدورة: 3 شهور</p>
+            <div class="price-box">
+              <div class="price-main"><span class="val" data-sar="1200 ريال" data-sdg="1,400,000 جنيه" data-usd="$160">1200 ريال</span> <small>بشهادة معتمدة</small></div>
+              <div class="price-alt"><span class="val" data-sar="950 ريال" data-sdg="1,100,000 جنيه" data-usd="$125">950 ريال</span> <small>بدون شهادة</small></div>
+            </div>
+            <ul class="features-list">
+              <li>✓ Front-End + Back-End وقواعد البيانات</li>
+              <li>✓ بناء ورفع مشاريع متكاملة أونلاين</li>
+              <li>✓ تأهيل شامل للعمل الحر والشركات</li>
+            </ul>
+          </div>
+          <button class="btn btn-orange btn-full select-course-btn" type="button" data-course="الباقة الشاملة (Front-End + Back-End)">سجّل في هذه الدورة</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- نهاية القسم الرابع (بيج) -->
+
+  <!-- ==========================================
+       بداية القسم الخامس (كحلي): آراء المتدربين
+       ========================================== -->
+  <section id="testimonials" class="section-navy has-shapes">
+    <div class="ambient-shapes" aria-hidden="true">
+      <span class="shape shape-1"></span>
+      <span class="shape shape-3"></span>
+    </div>
+
+    <div class="container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">قصص نجاح</span>
+        <h2>آراء متدربينا</h2>
+        <p>تجارب حقيقية لطلاب انطلقوا في سوق العمل التقني بعد معسكراتنا التدريبية</p>
+      </div>
+
+      <!-- بطاقات بيج بإطار عاكس على خلفية كحلية -->
+      <div class="grid-3">
+        <div class="testimonial-card reflective-card reveal-item">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="quote">"التطبيق العملي خطوة بخطوة جعلني أبني أول موقع متكامل لي خلال أسابيع قليلة، والمتابعة المستمرة مع المدربين فرقت معي كثيراً."</p>
+          </div>
+          <div class="student-info">
+            <strong>أحمد الطيب</strong>
+            <span>خريج مسار تطوير الواجهات Front-End</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reflective-card reveal-item">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="quote">"دورة الذكاء الاصطناعي اختصرت عليّ شهوراً من البحث العشوائي، وأصبحت أستخدم أدوات AI في أتمتة عملي اليومي باحترافية."</p>
+          </div>
+          <div class="student-info">
+            <strong>سارة محمد</strong>
+            <span>خريجة مسار الذكاء الاصطناعي وتطبيقاته</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reflective-card reveal-item">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="quote">"أفضل ما يميز أكاديمية كود المستقبل هو التركيز على المشاريع الحقيقية وبناء ملف أعمال قوي جاهز للتقديم على الوظائف."</p>
+          </div>
+          <div class="student-info">
+            <strong>عثمان خالد</strong>
+            <span>خريج المسار الشامل Full-Stack</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- نهاية القسم الخامس (كحلي) -->
+
+  <!-- ==========================================
+       بداية القسم السادس (بيج): الأسئلة الشائعة
+       ========================================== -->
+  <section id="faq" class="section-beige">
+    <div class="container faq-container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">استفسارات</span>
+        <h2>الأسئلة الشائعة</h2>
+        <p>إجابات واضحة لأكثر الأسئلة تكراراً حول نظام الدراسة والتسجيل</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reflective-card reveal-item">
+          <button class="faq-question" type="button">
+            <span>كيف تتم الدراسة في المعسكرات التدريبية؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>تتم الدراسة أونلاين عن بُعد عبر محاضرات تفاعلية مباشرة، مع تسجيل جميع الجلسات للرجوع إليها في أي وقت، وتطبيق عملي مستمر بعد كل محاضرة.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reflective-card reveal-item">
+          <button class="faq-question" type="button">
+            <span>هل أحتاج إلى خبرة برمجية سابقة قبل التسجيل؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>لا، جميع المسارات تبدأ من الصفر وتأخذك بالتدريج حتى مستوى الاحتراف وبناء المشاريع الكاملة.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reflective-card reveal-item">
+          <button class="faq-question" type="button">
+            <span>ما الفرق بين التسجيل بشهادة معتمدة وبدون شهادة؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>المحتوى التدريبي والتطبيق العملي متطابق تماماً في الحالتين، والفرق فقط في إصدار الشهادة المعتمدة بعد اجتياز المشروع النهائي.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reflective-card reveal-item">
+          <button class="faq-question" type="button">
+            <span>كيف يتم تأكيد الحجز وسداد الرسوم؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>بمجرد إرسال بياناتك في نموذج الحجز، يتم تحويلك مباشرة إلى واتساب الأكاديمية لتأكيد مقعدك وتوضيح وسائل الدفع المتاحة في بلدك.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- نهاية القسم السادس (بيج) -->
+
+  <!-- ==========================================
+       بداية التذييل (كحلي) وإضافة تواصل واتساب التفاعلية
+       ========================================== -->
+  <footer class="footer-navy">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">كود <span>المستقبل</span></a>
+        <p class="footer-desc">أكاديمية تقنية متخصصة في التدريب العملي عن بُعد لتأهيل المبرمجين والمصممين لسوق العمل العالمي.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="#about">عن الأكاديمية</a></li>
+          <li><a href="#tracks">المسارات التدريبية</a></li>
+          <li><a href="#pricing">الباقات والأسعار</a></li>
+          <li><a href="#register">احجز مقعدك</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <p>الخرطوم — تدريب أونلاين لجميع الدول</p>
+        <p>واتساب التسجيل المباشر متاح على مدار الساعة</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 أكاديمية كود المستقبل التقنية. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- نافذة واتساب تفاعلية منبثقة + زر عائم نابض -->
+  <div class="whatsapp-widget">
+    <div id="waPopup" class="wa-popup reflective-card" role="dialog" aria-label="تواصل سريع عبر واتساب">
+      <div class="wa-popup-header">
+        <div>
+          <strong>واتساب أكاديمية كود المستقبل</strong>
+          <span>متصل الآن للرد الفوري</span>
+        </div>
+        <button id="waCloseBtn" type="button" class="wa-close" aria-label="إغلاق">×</button>
+      </div>
+      <p class="wa-popup-intro">اختر استفساراً سريعاً أو اكتب رسالتك وسنفتح لك محادثة واتساب مباشرة:</p>
+      <div class="wa-quick-tags">
+        <button type="button" class="wa-tag" data-msg="مرحباً أكاديمية كود المستقبل، أود الاستفسار عن تفاصيل الدورات ومواعيد الدفعة القادمة.">مواعيد الدفعة القادمة</button>
+        <button type="button" class="wa-tag" data-msg="مرحباً أكاديمية كود المستقبل، أرغب في معرفة تفاصيل الباقات وخيارات الدفع.">الباقات وخيارات الدفع</button>
+      </div>
+      <form id="waQuickForm" class="wa-quick-form">
+        <input type="text" id="waCustomMsg" placeholder="اكتب رسالتك هنا..." required />
+        <button type="submit" class="btn btn-orange btn-full">إرسال عبر واتساب</button>
+      </form>
+    </div>
+
+    <button id="waFloatBtn" type="button" class="whatsapp-float pulse-ring" aria-label="فتح نافذة واتساب">
+      💬
+    </button>
+  </div>
+  <!-- نهاية التذييل وإضافة تواصل واتساب -->
+
+  <!-- ربط ملف الجافاسكريبت -->
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- ==========================================
+     نهاية ملف HTML - صفحة أكاديمية كود المستقبل التقنية
+     ========================================== -->
