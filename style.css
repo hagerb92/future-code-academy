@@ -1245,4 +1245,30 @@ h4,
 
 /* ==========================================
    نهاية ملف التنسيقات
-   ========================================== */
+   ========================================== */ 
+/* START: Academy Facebook Footer Link */
+.academy-social-footer {
+  text-align: center;
+  padding: 14px 16px 22px;
+  background-color: transparent;
+}
+
+.academy-facebook-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background-color: #f97316;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.academy-facebook-link:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+/* END: Academy Facebook Footer Link */
+
