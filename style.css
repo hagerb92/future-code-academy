@@ -1247,47 +1247,50 @@ h4,
    نهاية ملف التنسيقات
    ========================================== */  
 /* START: Academy Facebook Footer Link */
-.academy-social-footer {
+footer .academy-social-footer {
   text-align: center;
   padding: 12px 16px 10px;
+  background: transparent;
 }
 
-.academy-facebook-link {
+footer .academy-social-footer .academy-facebook-link {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   padding: 8px 18px;
   border-radius: 999px;
-  background-color: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  color: #f8fafc !important;
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
   backdrop-filter: blur(6px);
+  box-shadow: none !important;
   transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
-.academy-fb-icon {
+footer .academy-social-footer .academy-fb-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background-color: #1877f2;
-  color: #ffffff;
+  background: #1877f2 !important;
+  color: #ffffff !important;
   font-family: Arial, sans-serif;
   font-size: 0.9rem;
   font-weight: 800;
   line-height: 1;
 }
 
-.academy-facebook-link:hover {
-  background-color: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.5);
+footer .academy-social-footer .academy-facebook-link:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border-color: rgba(255, 255, 255, 0.55) !important;
   transform: translateY(-1px);
 }
 /* END: Academy Facebook Footer Link */
+
 
 
